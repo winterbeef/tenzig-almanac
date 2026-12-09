@@ -35,7 +35,7 @@ Entries are built from a small set of in-fiction document types, used as flavor,
 - **Field Note** — a later annotation on any of the above, signed and dated:
   `> **[FIELD NOTE — Name/Role, stardate]**` followed by the note text.
 - Primary fragments (ledgers, proclamations, letters, manifests) don't need a formal header — a simple `*[hand unknown, undated]*` attribution line is enough.
-- **Newswire** — present-day public ticker copy, collected on `content/the-perope-wire.md`. New issues go on top as the "Current Issue"; the previous current issue moves down to the head of "Back Issues" (newest first). Each issue opens with a `TABET–PEROPE PUBLIC NEWSWIRE — WEEKLY DIGEST` header block; headlines and wire text are neutral press copy, with signed field notes in the margins. Source tickers live in the vault as `3200.NNN News ticker.md` — never carry over their `#game/secret` rumor tables.
+- **Newswire** — present-day public ticker copy, collected on `content/the-perope-wire.md`. New issues go on top as the "Current Issue"; the previous current issue moves down to the head of "Back Issues" (newest first). Also refresh the "Latest from the Wire" callout at the top of `content/index.md` with the new issue's stardate and 3–4 headline links (`[[the-perope-wire#Exact Heading|Exact Heading]]`). Each issue opens with a `TABET–PEROPE PUBLIC NEWSWIRE — WEEKLY DIGEST` header block; headlines and wire text are neutral press copy, with signed field notes in the margins. Source tickers live in the vault as `3200.NNN News ticker.md` — never carry over their `#game/secret` rumor tables.
 
 ## Voice
 

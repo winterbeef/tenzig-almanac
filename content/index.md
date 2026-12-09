@@ -2,9 +2,17 @@
 title: "The Tenzig Almanac"
 ---
 
-![The Tarantula Nebula](https://home.illuminoid.com/games/tenzig/Tarantula%20Nebula.jpg)
+![A ring ship above a planet](images/ship-banner.jpg)
 
 *A Compiled Survey of the Cluster (Pre-Scream Fragments)*
+
+> [!info] Latest from the Wire — 3200.121
+> - [[the-perope-wire#Perimeter Agency Establishes Standing Presence on Tabet|Perimeter Agency Establishes Standing Presence on Tabet]]
+> - [[the-perope-wire#Eurymem Squadron Departs Campera on "Routine Rotation"|Eurymem Squadron Departs Campera on "Routine Rotation"]]
+> - [[the-perope-wire#Attempted Abduction in Tabet Arts District|Attempted Abduction in Tabet Arts District]]
+> - [[the-perope-wire#Avire Shield Drill Completed in Record Time|Avire Shield Drill Completed in Record Time]]
+>
+> [[the-perope-wire|Read the full digest and back issues →]]
 
 ## A Note From Whoever's Holding the Pen This Week
 
