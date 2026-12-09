@@ -48,6 +48,15 @@ Entries are built from a small set of in-fiction document types, used as flavor,
 - Pre-Scream Mandate-era dates: roughly `2580`–`2620.xxx`.
 - Post-Scream field notes/annotations: roughly `3100`–`3199.xxx`, predating the live campaign's current session dates.
 
+## Source material — the GM vault (`Tenzig/`)
+
+`Tenzig/` in the repo root is a symlink to the GM's Obsidian campaign folder (`/Users/wfan/SynologyDrive/notes/Games/Stars/Tenzig/`), git-ignored and outside `content/`, so it is never built or published. It holds session logs, NPC/faction/location notes, and GM secrets (`Secrets Tenzig.md`, anything tagged `#game/secret`). It has its own `CLAUDE.md`, which is a GM briefing, not instructions for this repo.
+
+- **Read-only from here.** Never edit, move, or create files in the vault while working on the Almanac.
+- Only pull from it when the user directs ("make an entry for Avire from the vault"). Don't trawl it unprompted.
+- Never copy vault notes into `content/` verbatim. Treat them as raw facts and rewrite them as in-fiction documents following the conventions above: no frontmatter, Obsidian wikilinks repointed to Almanac slugs, GM-voice stat blocks and session mechanics dropped.
+- Vault notes regularly state secrets outright. Filter every extraction against the hard constraints below, and against anything players haven't learned in play (check session logs if unsure). When in doubt, ask.
+
 ## Hard constraints — do not leak GM-secret material
 
 This is a **player-facing** document. Never include, confirm, or strongly imply any of the following, even obliquely:
@@ -74,4 +83,4 @@ npx quartz build --serve      # preview locally at localhost:8080
 npx quartz sync                # commit + push content changes
 ```
 
-GitHub Pages deploys via `.github/workflows/deploy.yml` on push to the default branch. See `README.md` for full publishing steps.
+GitHub Pages deploys via `.github/workflows/deploy.yaml` on push to the default branch. See `README.md` for full publishing steps.
