@@ -4,7 +4,7 @@ Guidance for Claude Code (or any Claude instance) working in this repo.
 
 ## What this repo is
 
-A [Quartz](https://quartz.jzhao.xyz/) static site publishing the **Tenzig Almanac** — an in-universe, player-facing "pre-Scream travelogue" for the Tenzig sector, a Stars Without Number tabletop campaign setting (campaign: *Dusk's Long Shadow*). It is a compiled fictional document, not a wiki about the campaign — every file should read as a primary or annotated source *within* the fiction, not as GM reference material.
+A [Quartz](https://quartz.jzhao.xyz/) static site publishing the **Tenzig Almanac** — an in-universe, player-facing almanac of the Tenzig sector, a Stars Without Number tabletop campaign setting (campaign: *Dusk's Long Shadow*). The Almanac itself is a **present-day** compilation (era `3200`), cobbled together from sources of every age: pre-Scream Mandate records and fragments, centuries of post-Scream annotation, and contemporary reporting, gossip, and newswire copy. It is a compiled fictional document, not a wiki about the campaign — every file should read as a primary or annotated source *within* the fiction, not as GM reference material.
 
 All page content lives under `content/`. Everything outside `content/` (config, workflow files, this file) is ordinary Quartz repo scaffolding.
 
@@ -35,18 +35,20 @@ Entries are built from a small set of in-fiction document types, used as flavor,
 - **Field Note** — a later annotation on any of the above, signed and dated:
   `> **[FIELD NOTE — Name/Role, stardate]**` followed by the note text.
 - Primary fragments (ledgers, proclamations, letters, manifests) don't need a formal header — a simple `*[hand unknown, undated]*` attribution line is enough.
+- **Newswire** — present-day public ticker copy, collected on `content/the-perope-wire.md`. New issues go on top as the "Current Issue"; the previous current issue moves down to the head of "Back Issues" (newest first). Each issue opens with a `TABET–PEROPE PUBLIC NEWSWIRE — WEEKLY DIGEST` header block; headlines and wire text are neutral press copy, with signed field notes in the margins. Source tickers live in the vault as `3200.NNN News ticker.md` — never carry over their `#game/secret` rumor tables.
 
 ## Voice
 
 - **Many sources, not a few recurring narrators.** Don't default to the same two or three named annotators across every entry — invent new one-off voices freely (haulers, dockhands, Mandate surveyors, smugglers, Cerberus Corps agents, Archive adepts, warlords, physicians, etc.). A handful of names may recur, but no single voice should dominate the book.
-- Mix pre-Scream and post-Scream sources within an entry where it makes sense. Pre-Scream fragments don't know what's coming; post-Scream field notes read them with hindsight, and should sometimes disagree with each other.
+- Mix sources of different ages within an entry where it makes sense: pre-Scream, post-Scream, and present-day. Pre-Scream fragments don't know what's coming; later field notes read them with hindsight, and should sometimes disagree with each other.
 - Dry/bureaucratic for Mandate records, terse and unpolished for dispatches, personal and opinionated for field notes. Let entries contradict each other — the book is a compilation, not a single authorial voice, and unresolved contradictions are a feature.
 
 ## In-fiction dating
 
-- **The Scream** happened ~600 years before "now." Current campaign era is `3200.xxx`.
+- **The Scream** happened ~600 years before "now." The present, when the Almanac is being compiled and the campaign is live, is `3200.xxx`.
 - Pre-Scream Mandate-era dates: roughly `2580`–`2620.xxx`.
-- Post-Scream field notes/annotations: roughly `3100`–`3199.xxx`, predating the live campaign's current session dates.
+- Post-Scream annotations and fragments: anywhere from the Scream to the present, mostly `3100`–`3199.xxx`.
+- Present-day material (dossiers, news, recent field notes): `3200.xxx`. Don't date anything later than the most recent session's stardate in the vault, and don't report events the players haven't reached yet.
 
 ## Source material — the GM vault (`Tenzig/`)
 
@@ -54,7 +56,7 @@ Entries are built from a small set of in-fiction document types, used as flavor,
 
 - **Read-only from here.** Never edit, move, or create files in the vault while working on the Almanac.
 - Only pull from it when the user directs ("make an entry for Avire from the vault"). Don't trawl it unprompted.
-- Never copy vault notes into `content/` verbatim. Treat them as raw facts and rewrite them as in-fiction documents following the conventions above: no frontmatter, Obsidian wikilinks repointed to Almanac slugs, GM-voice stat blocks and session mechanics dropped.
+- Never copy vault notes into `content/` verbatim. Treat them as raw facts and rewrite them as in-fiction documents following the conventions above: Obsidian wikilinks repointed to Almanac slugs, GM-voice stat blocks and session mechanics dropped.
 - Vault notes regularly state secrets outright. Filter every extraction against the hard constraints below, and against anything players haven't learned in play (check session logs if unsure). When in doubt, ask.
 
 ## Hard constraints — do not leak GM-secret material
