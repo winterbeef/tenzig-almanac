@@ -45,7 +45,7 @@ Picked up strange traffic out at the far edge of the system today, well past the
 
 TO ALL CREWS BOOKING PASSAGE THROUGH PEROPE:
 
-The [[eurymem-and-hypsila|Eurymedon Concern]] has purchased exclusive survey and salvage rights to the second rock and its surrounding debris field for a period of no less than eleven years. Unauthorized approach will be treated as trespass on Concern property and reported to the appropriate naval authority.
+The Eurymedon Concern has purchased exclusive survey and salvage rights to the second rock and its surrounding debris field for a period of no less than eleven years. Unauthorized approach will be treated as trespass on Concern property and reported to the appropriate naval authority.
 
 Crews are reminded that "appropriate naval authority" in this instance means the Concern's own security contractors, who are, in the Consortium's professional opinion, considerably less patient than the actual navy.
 

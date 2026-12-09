@@ -10,7 +10,7 @@ All page content lives under `content/`. Everything outside `content/` (config, 
 
 ## Content conventions
 
-- **No frontmatter/properties.** Every page opens directly with a single `# H1` title — no YAML block above it. Metadata that would normally live in frontmatter (title, source type, date) is instead written *in-fiction*, inside the page body (see "Document formats" below).
+- **Frontmatter: `title` only.** Every page opens with a YAML block holding just the page title (`title: "Perope (0404)"`), which Quartz renders as the heading — so no `# H1` in the body. No other properties (no dates, tags, etc.): source type, provenance, and dates are written *in-fiction*, inside the page body (see "Document formats" below).
 - **Wikilinks**, Obsidian/Quartz style: `[[filename]]` or `[[filename|Display Text]]`. Link target is the target file's slug (filename without `.md`), not its title. When adding a new page, check for natural cross-links to existing entries and add them both ways where it makes sense.
 - **Never use `[[slug|Display]]` wikilink syntax inside a Markdown table cell.** GFM table parsing splits cells on every unescaped `|`, including the one inside the wikilink's alias syntax — this tears the link in half before it can render (confirmed by direct pipeline test, not just inspection). Backslash-escaping the pipe (`[[slug\|Display]]`) fixes the table split but then breaks the wikilink's own alias parsing instead. Inside tables, use a standard Markdown link — `[Display](slug)` — which has no pipe character at all and resolves to the same page. Wikilinks are fine everywhere else (prose, field notes, blockquotes).
 - File slugs are `kebab-case` and descriptive (`the-porth-belt.md`, not `porth.md`).
