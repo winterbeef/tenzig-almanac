@@ -39,7 +39,7 @@ The Heirs are less a single organization than a loose banner flown by several cr
 > Word going around is Obregon and Roma don't actually get along, and the "shared banner" is closer to a truce than a partnership. Nobody I've talked to wants to be nearby if that truce ever breaks.
 
 > **[NEWS CLIP — Cantho shipping advisory, 3199.180]**
-> ROUTE ADVISORY REISSUED — Independent haulers are again advised to avoid unescorted transit through the outer Porth approaches following at least three confirmed interdiction incidents this cycle attributed to Heirs-affiliated vessels. Perimeter Agency-contracted convoys report no incidents on the same route.
+> ROUTE ADVISORY REISSUED — Independent haulers are again advised to avoid unescorted transit through the outer Porth approaches following at least three confirmed interdiction incidents this cycle attributed to Heirs-affiliated vessels. Convoys traveling under armed escort report no incidents on the same route.
 
 > **[FIELD NOTE — Old Ferro, dockhand, Cardoza, 3199.241]**
 > Roma's crew put a hole in a friend of mine's hull two cycles back — not fatal, but close, and not necessary either, from what I heard. I don't care what the Obregon side's manners are like. Whole thing's still the Heirs to me and I'll say so to anyone who asks.

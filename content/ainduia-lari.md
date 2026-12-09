@@ -23,7 +23,7 @@ Threat Assessment:   [MANDATE RATING REDACTED]
 > Whatever this garrison was watching for, it evidently did not stop the one hazard that mattered most. I have found no record of Ainduia Lari's containment charter ever addressing anything resembling the Scream itself — which either means the garrison never saw it coming, or saw it coming and could do nothing about it, or the Scream was simply never within its mandate to watch for. Something did grow from this garrison's charter, much later. I will say only that it still exists, still watches, and still does not enjoy discussing its business over dinner.
 
 > **[FIELD NOTE — Cor. Dassin, Cerberus Corps field agent, 3188.170]**
-> I've dealt with the present-day version of whoever this is. Okonkwo-Reyes is being polite about it. They are not fun people to owe a favor to. Filing that here for whoever reads this next.
+> I carry the present-day version of this charter in my pocket. Okonkwo-Reyes is being polite about us. We are not fun people to owe a favor to. Filing that here for whoever reads this next. See [[the-perimeter-agency]].
 
 ## Recruitment Notice, Posted at Several Regional Shipyards
 
