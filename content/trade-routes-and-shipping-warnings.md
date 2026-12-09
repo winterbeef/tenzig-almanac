@@ -17,7 +17,7 @@ Last Verified: 2611.046
 | Route | Mandate Rating | Consortium Notes |
 |---|---|---|
 | [Lycos](lycos)–Rado | no hazard | safest lane in cluster |
-| [Perope](perope) crossing | hazard surcharge applied, disputed | Consortium considers surcharge outdated, petitioned twice for removal |
+| [Perope](perope) approach to Tabet | hazard surcharge applied, disputed | Consortium considers surcharge outdated, petitioned twice for removal |
 | [Eurymem](eurymem-and-hypsila)–Hypsila corridor | politically tense | physically uneventful; avoid cargo resembling military materiel |
 
 > [MANDATE ADVISORY — 2611.046] Outer Hypsila approach carries elevated risk of privateer activity. No further hazard classification changes recommended pending review.
@@ -25,7 +25,7 @@ Last Verified: 2611.046
 ## Field Notes
 
 > **[FIELD NOTE — J. Praast, Mandate Cartographic Office (ret.), 3134.054]**
-> I've read enough of the old Consortium's paperwork to recognize their house style, and their persistent, almost touching insistence that the Perope surcharge was unnecessary appears in no fewer than four separate documents I've gathered. I don't think they ever got their wish. Not long after that guide was printed, the surcharge stopped being the problem, and the crossing itself became one no surcharge could have priced fairly.
+> I've read enough of the old Consortium's paperwork to recognize their house style, and their persistent, almost touching insistence that the Perope surcharge was unnecessary appears in no fewer than four separate documents I've gathered. I don't think they ever got their wish. Not long after that guide was printed, the surcharge stopped being the problem, and the approach itself became one no surcharge could have priced fairly.
 
 > **[FIELD NOTE — R. Achterberg, independent hauler, 3142.080]**
 > Every time I read "the Consortium's professional opinion" in one of these old documents I hear the sound of a man about to be very wrong very publicly. Present company, historically, included — I've said dumber things about routes I thought I understood.

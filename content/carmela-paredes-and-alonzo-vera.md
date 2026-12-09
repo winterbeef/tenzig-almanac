@@ -24,7 +24,7 @@ Last Updated:  3199.301
 ## Field Notes
 
 > **[FIRST-HAND ACCOUNT — Vita Solva, Guild of Pilots council, 3199.288]**
-> Met Paredes myself when the Guild was asked to consider escorting her mission. Council's mixed on it — Dessa thinks the whole thing guts our relevance if it works, Foret just wants to look at the hardware, Marek's staying neutral until we vote. But I'll say this for Paredes: the woman cannot hold eye contact to save her life, goes red the second you push back on anything, and she still walked into that council room and made her case like she'd rehearsed it a hundred times because she believed every word. I don't know if I trust the plan. I trust her.
+> Met Paredes myself when the Guild was asked to consider escorting her mission. Council's mixed on it — Odile thinks the whole thing guts our relevance if it works, Foret just wants to look at the hardware, Teodor's staying neutral until we vote. But I'll say this for Paredes: the woman cannot hold eye contact to save her life, goes red the second you push back on anything, and she still walked into that council room and made her case like she'd rehearsed it a hundred times because she believed every word. I don't know if I trust the plan. I trust her.
 
 > **[OPPO RESEARCH MEMO — unattributed, recovered, presumed Divant-aligned]**
 > Subject continues to solicit support for unrestricted knowledge transfer outside vetted channels. Recommend continued monitoring of Subject's travel itinerary and any parties providing logistical support for the Tabet mission. Note: prior attempts at direct engagement with Subject's position have not been productive; Subject does not appear to negotiate so much as present.
